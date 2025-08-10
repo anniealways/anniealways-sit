@@ -1,0 +1,12 @@
+{
+  "products": [
+    {
+      "title": "Cozy Van Blanket",
+      "vendor": "Amazon",
+      "price": "$29",
+      "url": "https://www.amazon.com/shop/anniessence",
+      "image": "",
+      "note": "Family van essential"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+collections:
+  - name: "blog"
+    label: "Blog Posts"
+    files:
+      - label: "Posts"
+        name: "posts"
+        file: "blog/posts.json"
+        format: "json"
+        fields:
+          - label: "Posts"
+            name: "posts"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Excerpt", name: "excerpt", widget: "text"}
+              - {label: "Date", name: "date", widget: "date"}
+              - {label: "Category", name: "category", widget: "string"}
+              - {label: "Category Label", name: "category_label", widget: "string"}
+              - {label: "URL", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+
+  - name: "shop"
+    label: "Shop Products"
+    files:
+      - label: "Products"
+        name: "products"
+        file: "shop/products.json"
+        format: "json"
+        fields:
+          - label: "Products"
+            name: "products"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Vendor", name: "vendor", widget: "string"}
+              - {label: "Price", name: "price", widget: "string"}
+              - {label: "URL", name: "url", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Note", name: "note", widget: "string"}

@@ -1,0 +1,13 @@
+{
+  "posts": [
+    {
+      "title": "Sample Post",
+      "excerpt": "This is a sample blog post.",
+      "date": "Aug 10, 2025",
+      "category": "relationship-family",
+      "category_label": "Relationship & Family",
+      "url": "#",
+      "image": ""
+    }
+  ]
+}
